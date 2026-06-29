@@ -378,6 +378,7 @@ var (
 		"logd":                                   EXCEPTION_NO_FUZZER,
 		"looper_stats":                           EXCEPTION_NO_FUZZER,
 		"lpdump_service":                         EXCEPTION_NO_FUZZER,
+		"lunar_backup":                           EXCEPTION_NO_FUZZER,
 		"mdns":                                   EXCEPTION_NO_FUZZER,
 		"media.aaudio":                           EXCEPTION_NO_FUZZER,
 		"media.audio_flinger":                    []string{"audioflinger_aidl_fuzzer"},

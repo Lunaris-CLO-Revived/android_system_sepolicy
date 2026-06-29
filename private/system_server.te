@@ -1928,3 +1928,8 @@ set_prop(system_server, thermal_profile_prop)
 # wrapfd device node and the wrapfds.
 neverallowxperm system_server wrapfd_device:chr_file ioctl ~{ WRAPFD_DEV_IOC_WRAP };
 neverallowxperm system_server system_server_wrapfd:anon_inode ioctl ~{ dma_buf_ioctls wrapfd_ioctls };
+
+# CE-only staging bridges client descriptors to installd. Never exposed to apps.
+allow system_server lunar_backup_staging_file:dir create_dir_perms;
+allow system_server lunar_backup_staging_file:file create_file_perms;
+type_transition system_server system_data_file:dir lunar_backup_staging_file "lunar_backup";

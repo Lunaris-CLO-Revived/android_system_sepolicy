@@ -1003,3 +1003,5 @@
 #############################
 # For casefolding_remover
 /system/bin/casefolding_remover u:object_r:casefolding_remover_exec:s0
+
+/data/system_ce/[0-9]+/lunar_backup(/.*)? u:object_r:lunar_backup_staging_file:s0
